@@ -10,6 +10,10 @@ A custom-built, decoder-only Transformer language model designed to translate co
 * **Semantic Prompting:** Designed a structured prompt format using semantic boundary tokens (`<ERROR>`, `<EXPLANATION>`) to cleanly separate inputs and outputs during inference.
 * **FastAPI Ready:** Designed to be easily integrated into a FastAPI backend for real-time error explanation serving.
 
+## Training Results
+Here are the training and validation loss curves from our Kaggle T4 session, achieving a minimum validation loss of ~2.11!
+![Training Curves](kaggle_training_curves.png)
+
 ## Project Structure
 * **`model.py`**: The PyTorch Transformer implementation. 
 * **`BPEtokenizer.py` / `FastTokenizer.py`**: Custom from-scratch BPE tokenizer implementation.
